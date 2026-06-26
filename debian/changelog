@@ -1,3 +1,66 @@
+libhttp-daemon-perl (6.16-1+deb13u1~deb12u1) bookworm-security; urgency=high
+
+  * Team upload.
+  * Rebuild for bookworm-security
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 20 Jun 2026 23:18:21 +0200
+
+libhttp-daemon-perl (6.16-1+deb13u1) trixie-security; urgency=high
+
+  * Team upload.
+  * Fix CVE-2026-8450: send_file() honoured 2-arg open() shell-magic
+    (Closes: #1138050)
+  * Add regression test for send_file() shell-magic refusal
+
+ -- Salvatore Bonaccorso <carnil@debian.org>  Sat, 20 Jun 2026 23:14:47 +0200
+
+libhttp-daemon-perl (6.16-1) unstable; urgency=medium
+
+  * Import upstream version 6.16.
+  * Declare compliance with Debian Policy 4.6.2.
+  * Remove debian/patches/CVE-2022-31081*
+    as this is fixed in this release.
+  * Update years of packaging copyright.
+
+ -- gregor herrmann <gregoa@debian.org>  Sat, 25 Feb 2023 02:48:14 +0100
+
+libhttp-daemon-perl (6.14-2) unstable; urgency=medium
+
+  * Team upload.
+  * Disable CVE-2022-31081-testcase.patch for now as it uses
+    HTTP::Tiny internals that have changed in newer versions.
+    (Closes: #1016761)
+
+ -- Niko Tyni <ntyni@debian.org>  Thu, 29 Sep 2022 21:57:06 +0300
+
+libhttp-daemon-perl (6.14-1.1) unstable; urgency=medium
+
+  * Non-maintainer upload.
+  * CVE-2022-31081 (Closes: #1014808)
+    improved Content-Length: handling in HTTP-header
+
+ -- Thorsten Alteholz <debian@alteholz.de>  Tue, 26 Jul 2022 20:08:59 +0200
+
+libhttp-daemon-perl (6.14-1) unstable; urgency=medium
+
+  * Import upstream version 6.14.
+
+ -- gregor herrmann <gregoa@debian.org>  Fri, 04 Mar 2022 18:08:59 +0100
+
+libhttp-daemon-perl (6.13-1) unstable; urgency=medium
+
+  [ Debian Janitor ]
+  * Remove constraints unnecessary since buster
+    * libhttp-daemon-perl: Drop versioned constraint on libhttp-proxy-perl,
+      librpc-xml-perl and libwww-mechanize-perl in Breaks.
+
+  [ gregor herrmann ]
+  * Import upstream version 6.13.
+  * Declare compliance with Debian Policy 4.6.0.
+  * Update years of packaging copyright.
+
+ -- gregor herrmann <gregoa@debian.org>  Sat, 12 Feb 2022 19:07:19 +0100
+
 libhttp-daemon-perl (6.12-1) unstable; urgency=medium
 
   * Import upstream version 6.12.
